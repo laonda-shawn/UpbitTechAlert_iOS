@@ -1,0 +1,32 @@
+name: UpbitTechAlert_iOS
+options:
+  bundleIdPrefix: io.laonda
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "16.0"
+  developmentLanguage: ko
+
+settings:
+  base:
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+
+targets:
+  UpbitTechAlert_iOS:
+    type: application
+    platform: iOS
+    sources:
+      - path: UpbitTechAlert_iOS
+        excludes:
+          - "**/.DS_Store"
+    settings:
+      base:
+        INFOPLIST_FILE: UpbitTechAlert_iOS/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: io.laonda.UpbitTechAlertMobile
+        PRODUCT_NAME: 업비트 백테스트
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: 1
+        SUPPORTS_MACCATALYST: false
+        IPHONEOS_DEPLOYMENT_TARGET: "16.0"

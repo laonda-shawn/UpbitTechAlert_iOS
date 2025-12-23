@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="22758" systemVersion="24B83" minimumToolsVersion="Automatic" sourceLanguage="Swift" usedWithSwiftData="NO" userDefinedModelVersionIdentifier="">
+    <entity name="CachedCandle" representedClassName="CachedCandle" syncable="YES" codeGenerationType="class">
+        <attribute name="candleAccTradePrice" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="candleAccTradeVolume" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="candleDateTimeKst" attributeType="String"/>
+        <attribute name="candleDateTimeUtc" attributeType="String"/>
+        <attribute name="highPrice" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="lowPrice" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="market" attributeType="String"/>
+        <attribute name="openingPrice" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="timeframe" attributeType="String"/>
+        <attribute name="timestamp" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="tradePrice" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <fetchIndex name="byMarketTimeframeTimestamp">
+            <fetchIndexElement property="market" type="Binary" order="ascending"/>
+            <fetchIndexElement property="timeframe" type="Binary" order="ascending"/>
+            <fetchIndexElement property="timestamp" type="Binary" order="ascending"/>
+        </fetchIndex>
+    </entity>
+</model>
